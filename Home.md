@@ -1,12 +1,11 @@
 The wip-librbd-rwl-3 branch here contains the Replicated Write Log (RWL) for RBD. RWL is a write-back cache for RBD. RWL works best in byte addressable persistent memory. RWL supports replication, ideally over RDMA.
 
-Things to add here:
-* RWL Overview
+* [RWL Overview](Project-overview)
 
-See the [project overview](Project-overview) page.
-* Basic RWL usage (enable cache on an image, see that it works)
+What is this, and how does it work?
+* [Basic RWL Usage](Basic-rwl-usage)
 
-[Basic RWL Usage](Basic-rwl-usage)
+How to enable cache on an image, and see that it works.
 * Common issues
 * Plans and discussions
   * First wave ([PR 24066](https://github.com/ceph/ceph/pull/24066))
