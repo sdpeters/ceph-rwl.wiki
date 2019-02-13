@@ -9,7 +9,7 @@ See the [project overview](Project-overview) page.
 [Basic RWL Usage](Basic-rwl-usage)
 * Common issues
 * Plans and discussions
-  * First wave (PR 24066)
+  * First wave ([PR 24066](https://github.com/ceph/ceph/pull/24066))
     * Capabilities and limitations
 Unreplicated write-back cache. Requires fsdax filesystem on pmem. Meets Intel's 
 tail latency performance target (99.99% of writes complete in <3mS, 2K IOPS, 4K random writes).
